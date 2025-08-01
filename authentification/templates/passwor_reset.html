@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Réinitialisation du mot de passe</title>
+</head>
+<body>
+    <h1>Réinitialisation du mot de passe</h1>
+    {% if message %}
+        <p>{{ message }}</p>
+    {% endif %}
+    <form method="post">
+        {% csrf_token %}
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+        <button type="submit">Envoyer</button>
+    </form>
+</body>
+</html>

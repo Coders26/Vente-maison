@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Activation de compte</title>
+</head>
+<body>
+    <p>Bonjour {{ user.username }},</p>
+    <p>Merci de vous être inscrit sur notre site. Veuillez cliquer sur le lien ci-dessous pour activer votre compte:</p>
+    <p><a href="http://{{ domain }}{% url 'activate' uidb64=uid token=token %}">Activer votre compte</a></p>
+    <p>Merci!</p>
+</body>
+</html>
